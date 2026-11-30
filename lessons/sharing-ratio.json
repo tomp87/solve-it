@@ -1,0 +1,125 @@
+{
+ "id": "sharing-ratio",
+ "title": "Sharing Ratio",
+ "topic": "ratio",
+ "youtubeId": "G6tdmdO6tlo",
+ "duration": 162.21,
+ "chapters": [
+  {
+   "name": "Intro",
+   "start": 0
+  },
+  {
+   "name": "The Method",
+   "start": 9.8
+  },
+  {
+   "name": "Why It Works",
+   "start": 33.71
+  },
+  {
+   "name": "Three-Part Ratios",
+   "start": 50.12
+  },
+  {
+   "name": "When You Know One Share",
+   "start": 71.71
+  },
+  {
+   "name": "When You Know the Difference",
+   "start": 91.37
+  },
+  {
+   "name": "Exam Tips",
+   "start": 112.73
+  },
+  {
+   "name": "Your Turn",
+   "start": 125.13
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 9.8,
+   "chapter": "Intro",
+   "title": "Intro: The Exam Question",
+   "says": "Share £60 in the ratio 2 to 3. The answer is £24 and £36, and by the end of this video, you'll do these in three quick steps.",
+   "onScreen": "Ratio bar: question £60, 2:3"
+  },
+  {
+   "start": 9.8,
+   "end": 33.71,
+   "chapter": "The Method",
+   "title": "The Method: Three Quick Steps",
+   "says": "Step one: add the parts. 2 plus 3 is 5 parts. Step two: divide to find one part. 60 divided by 5 is 12, so each part is worth £12. Step three: multiply. 2 parts is 2 times 12, which is £24. 3 parts is 3 times 12, which is £36. So the answer is £24 and £36.",
+   "onScreen": "Ratio bar: £60, 2:3",
+   "key": "Add the parts. Divide to find one part. Multiply."
+  },
+  {
+   "start": 33.71,
+   "end": 50.12,
+   "chapter": "Why It Works",
+   "title": "Why It Works",
+   "says": "Here's why that works. A ratio of 2 to 3 means for every £2 the first person gets, the second gets £3. So every £5 is shared out as 2 and 3. £60 is twelve lots of £5, so they get twelve lots of 2, and twelve lots of 3.",
+   "onScreen": "Worked: 2 : 3 → every £5 splits £2 and £3 | £60 = 12 lots of £5 | 12 × £2 = £24 · 12 × £3 = £36 | ✓ £24 + £36 = £60",
+   "key": "Check: the shares should add back up to the total."
+  },
+  {
+   "start": 50.12,
+   "end": 71.71,
+   "chapter": "Three-Part Ratios",
+   "title": "Three-Part Ratios",
+   "says": "It works the same with three people. Share £90 in the ratio 1 to 2 to 3. Add the parts: 6 parts. Divide: 90 divided by 6 is 15, so one part is £15. Then multiply: £15, £30 and £45. So the answer is £15, £30 and £45.",
+   "onScreen": "Ratio bar: £90, 1:2:3",
+   "key": "Any number of people: add all the parts first."
+  },
+  {
+   "start": 71.71,
+   "end": 91.37,
+   "chapter": "When You Know One Share",
+   "title": "When You Know One Share",
+   "says": "Here's the twist examiners love. Amy and Ben share sweets in the ratio 2 to 3. Amy gets 24. How many does Ben get? Don't add the parts this time. Amy's 2 parts are 24, so one part is 12. Ben has 3 parts, so 3 times 12 is 36. So Ben gets 36.",
+   "onScreen": "Ratio bar: 2:3, Amy and Ben, Amy = 24",
+   "key": "Given one share? Divide by that person's parts, not the total."
+  },
+  {
+   "start": 91.37,
+   "end": 112.73,
+   "chapter": "When You Know the Difference",
+   "title": "When You Know the Difference",
+   "says": "And if you're told the difference: the ratio is 2 to 5, and Ben gets £15 more than Amy. The difference is 3 parts, so 3 parts are £15, and one part is £5. Amy gets 2 times 5, £10. Ben gets 5 times 5, £25. So Amy gets £10 and Ben gets £25.",
+   "onScreen": "Ratio bar: 2:5, Amy and Ben, difference £15",
+   "key": "Given the difference? Divide by the difference in parts."
+  },
+  {
+   "start": 112.73,
+   "end": 125.13,
+   "chapter": "Exam Tips",
+   "title": "Exam Tips: Common Mistakes",
+   "says": "The mistakes that lose marks: dividing by 2 and by 3 instead of by the total parts, dividing by the total when you've been given one share, and giving the answers in the wrong order. Always check the shares add up.",
+   "onScreen": "Worked: ✗ £60 ÷ 2 and £60 ÷ 3 // divide by the total parts: 5 | ✗ 24 ÷ 5 when Amy gets 24 // her share is 2 parts: 24 ÷ 2 | ✓ add · divide · multiply · check"
+  },
+  {
+   "start": 125.13,
+   "end": 134.3,
+   "chapter": "Your Turn",
+   "title": "Your Turn: Question",
+   "says": "Your turn. Share £84 in the ratio 3 to 4. Pause the video and try it.",
+   "onScreen": "Your turn: question card with a countdown. Q: Share £84 in the ratio 3 : 4.",
+   "question": "Share £84 in the ratio 3 : 4",
+   "pauseForStudent": true
+  },
+  {
+   "start": 134.3,
+   "end": 147.45,
+   "chapter": "Your Turn",
+   "title": "Your Turn: Answer",
+   "says": "3 plus 4 is 7 parts. 84 divided by 7 is 12. So it's 3 times 12, £36, and 4 times 12, £48. If you got £36 and £48, you've got it.",
+   "onScreen": "Your turn: the answer A: £36 and £48.",
+   "question": "Share £84 in the ratio 3 : 4",
+   "answer": "£36 and £48"
+  }
+ ],
+ "exportedAt": "2026-11-30"
+}
