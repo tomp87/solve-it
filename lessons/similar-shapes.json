@@ -1,0 +1,119 @@
+{
+ "id": "similar-shapes",
+ "title": "Similar Shapes",
+ "topic": "similar-shapes",
+ "youtubeId": "ACqL80OkMwo",
+ "duration": 148.8,
+ "chapters": [
+  {
+   "name": "Intro",
+   "start": 0
+  },
+  {
+   "name": "The Method",
+   "start": 11.05
+  },
+  {
+   "name": "Why It Works",
+   "start": 28.23
+  },
+  {
+   "name": "Exam Question",
+   "start": 48.1
+  },
+  {
+   "name": "Going Backwards",
+   "start": 69.77
+  },
+  {
+   "name": "Exam Tips",
+   "start": 93.66
+  },
+  {
+   "name": "Your Turn",
+   "start": 106.01
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 11.05,
+   "chapter": "Intro",
+   "title": "Intro: The Exam Question",
+   "says": "A cube has a volume of 5 centimetres cubed. Every side is doubled. What's the new volume? It's not 10. It's 40, and by the end of this video you'll know exactly why.",
+   "onScreen": "Cube scale: question 2, volume 5 cm"
+  },
+  {
+   "start": 11.05,
+   "end": 28.23,
+   "chapter": "The Method",
+   "title": "The Method: Three Scale Factors",
+   "says": "Here's the rule. First, find the length scale factor. Call it k. Here the sides are doubled, so k is 2. Areas get multiplied by k squared, so 4. Volumes get multiplied by k cubed, so 8. 5 times 8 is 40 centimetres cubed.",
+   "onScreen": "Worked: lengths × k → k = 2 | areas × k² → × 4 | volumes × k³ → × 8 | 5 × 8 = 40 cm³ ✓",
+   "key": "Lengths × k. Areas × k². Volumes × k³."
+  },
+  {
+   "start": 28.23,
+   "end": 39.93,
+   "chapter": "Why It Works",
+   "title": "Why It Works: Volume",
+   "says": "Why cubed? Because doubling the sides doubles the shape in every direction. Twice as long. Twice as wide. And twice as tall. That's 2 times 2 times 2, which is 8 cubes.",
+   "onScreen": "Cube scale: 2"
+  },
+  {
+   "start": 39.93,
+   "end": 48.1,
+   "chapter": "Why It Works",
+   "title": "Why It Works: Area",
+   "says": "Area is flat, so it only grows in two directions. Double the sides of a square, and you get 2 times 2, which is 4 times the area.",
+   "onScreen": "Cube scale: area 2",
+   "key": "Area: two directions, k². Volume: three directions, k³."
+  },
+  {
+   "start": 48.1,
+   "end": 69.77,
+   "chapter": "Exam Question",
+   "title": "Exam Question: Surface Area",
+   "says": "A typical exam question. Two similar cylinders have heights of 4 and 12 centimetres. The small one has a surface area of 50 centimetres squared. Find the surface area of the large one. Lengths go from 4 to 12, so k is 3. It's an area, so multiply by 3 squared, which is 9. 50 times 9 is 450 centimetres squared.",
+   "onScreen": "Worked: heights 4 → 12, so k = 12 ÷ 4 = 3 | surface area → × k² = × 9 | 50 × 9 = 450 cm² ✓"
+  },
+  {
+   "start": 69.77,
+   "end": 93.66,
+   "chapter": "Going Backwards",
+   "title": "Going Backwards",
+   "says": "The harder version gives you the volumes and asks for a length. Two similar bottles have volumes of 16 and 54 centimetres cubed. The small one is 6 centimetres tall. How tall is the large one? 54 divided by 16 is 27 over 8. That's the volume scale factor, k cubed. So cube root it: k is 3 over 2. 6 times 3 over 2 is 9 centimetres.",
+   "onScreen": "Worked: volumes 16 → 54 | k³ = 54 ÷ 16 = 27/8 | cube root: k = 3/2 | height 6 × 3/2 = 9 cm ✓",
+   "key": "Given volumes or areas? Root first to get k."
+  },
+  {
+   "start": 93.66,
+   "end": 106.01,
+   "chapter": "Exam Tips",
+   "title": "Exam Tips: Common Mistakes",
+   "says": "The mistakes that lose marks: using k for an area or a volume, forgetting to cube root when you go backwards, and dividing the wrong way round. Always ask: is this a length, an area, or a volume?",
+   "onScreen": "Worked: ✗ volume × k // volume × k³ | ✗ using k³ as the length factor // cube root it first | ✓ length · area · volume?"
+  },
+  {
+   "start": 106.01,
+   "end": 120.34,
+   "chapter": "Your Turn",
+   "title": "Your Turn: Question",
+   "says": "Your turn. Two similar cones have heights of 5 and 15 centimetres. The small one has a volume of 12 centimetres cubed. Find the volume of the large one. Pause the video and try it.",
+   "onScreen": "Your turn: question card with a countdown. Q: Similar cones, heights 5 cm and 15 cm. Small volume = 12 cm³. Find the large volume.",
+   "question": "Similar cones, heights 5 cm and 15 cm. Small volume = 12 cm³. Find the large volume",
+   "pauseForStudent": true
+  },
+  {
+   "start": 120.34,
+   "end": 134.23,
+   "chapter": "Your Turn",
+   "title": "Your Turn: Answer",
+   "says": "k is 15 divided by 5, which is 3. It's a volume, so multiply by 3 cubed, which is 27. 12 times 27 is 324 centimetres cubed. If you got 324, you've got it.",
+   "onScreen": "Your turn: the answer A: k = 3, so volume × 27 → 324 cm³.",
+   "question": "Similar cones, heights 5 cm and 15 cm. Small volume = 12 cm³. Find the large volume",
+   "answer": "k = 3, so volume × 27 → 324 cm³"
+  }
+ ],
+ "exportedAt": "2026-12-03"
+}
