@@ -1,0 +1,124 @@
+{
+ "id": "straight-line-graphs",
+ "title": "Straight line graphs",
+ "topic": "linear-equations",
+ "youtubeId": "-qTLrxeQick",
+ "duration": 147.69,
+ "chapters": [
+  {
+   "name": "Intro",
+   "start": 0
+  },
+  {
+   "name": "The Method",
+   "start": 10.86
+  },
+  {
+   "name": "What m and c Mean",
+   "start": 38.04
+  },
+  {
+   "name": "Negative Gradients",
+   "start": 49.49
+  },
+  {
+   "name": "Parallel Lines",
+   "start": 68.42
+  },
+  {
+   "name": "Rearranging First",
+   "start": 80.9
+  },
+  {
+   "name": "Exam Tips",
+   "start": 96.04
+  },
+  {
+   "name": "Your Turn",
+   "start": 109.22
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 10.86,
+   "chapter": "Intro",
+   "title": "Intro: The Exam Question",
+   "says": "Find the equation of the straight line through 1, 5 and 3, 9. The answer is y = 2x + 3, and by the end of this video, you'll do these in three quick steps.",
+   "onScreen": "Line graph: question (1, 5) (3, 9)"
+  },
+  {
+   "start": 10.86,
+   "end": 38.04,
+   "chapter": "The Method",
+   "title": "The Method: Three Quick Steps",
+   "says": "Step one: find the gradient, m. From the first point to the second, y goes up 4, and x goes across 2. Up divided by across: 4 divided by 2, so m is 2. Step two: put one point into y = mx + c. 5 = 2 times 1, plus c. Step three: solve it. 5 = 2 plus c, so c is 3. So the line is y = 2x + 3.",
+   "onScreen": "Line graph: (1, 5) (3, 9)",
+   "key": "Gradient = up ÷ across. Substitute a point. Solve for c."
+  },
+  {
+   "start": 38.04,
+   "end": 49.49,
+   "chapter": "What m and c Mean",
+   "title": "What m and c Mean",
+   "says": "Here's what the numbers mean. m is the steepness: for every 1 you go across, the line goes up 2. And c is where the line crosses the y-axis. When x is 0, y is 3.",
+   "onScreen": "Line graph: meaning y = 2x + 3",
+   "key": "m = steepness. c = where it crosses the y-axis."
+  },
+  {
+   "start": 49.49,
+   "end": 68.42,
+   "chapter": "Negative Gradients",
+   "title": "Negative Gradients",
+   "says": "If the line goes downhill, the gradient is negative. Through 0, 8 and 4, 0: y goes down 8, x goes across 4. Minus 8 divided by 4, so m is minus 2. And it crosses the y-axis at 8, so c is 8. So it's y = minus 2x + 8.",
+   "onScreen": "Line graph: (0, 8) (4, 0)",
+   "key": "Downhill = negative gradient."
+  },
+  {
+   "start": 68.42,
+   "end": 80.9,
+   "chapter": "Parallel Lines",
+   "title": "Parallel Lines",
+   "says": "Parallel lines have the same gradient. So a line parallel to y = 2x + 3, crossing the y-axis at minus 1, is just y = 2x minus 1. Same steepness, different starting point.",
+   "onScreen": "Line graph: y = 2x + 3 and y = 2x - 1",
+   "key": "Parallel = same gradient."
+  },
+  {
+   "start": 80.9,
+   "end": 96.04,
+   "chapter": "Rearranging First",
+   "title": "Rearranging First",
+   "says": "Sometimes the equation's in disguise. 2y = 6x + 4. To read off m and c, it must start with y on its own. Divide everything by 2: y = 3x + 2. Now the gradient is 3 and it crosses at 2.",
+   "onScreen": "Worked: 2y = 6x + 4 | ÷ 2 everything | y = 3x + 2 | m = 3 · c = 2 ✓"
+  },
+  {
+   "start": 96.04,
+   "end": 109.22,
+   "chapter": "Exam Tips",
+   "title": "Exam Tips: Common Mistakes",
+   "says": "The mistakes that lose marks: doing across divided by up, forgetting the minus sign on a downhill line, and reading m and c before getting y on its own. Always check: does your line actually go through both points?",
+   "onScreen": "Worked: ✗ across ÷ up // gradient = up ÷ across | ✗ downhill but m positive // downhill = negative | ✗ 2y = 6x + 4 → m = 6 // get y on its own first"
+  },
+  {
+   "start": 109.22,
+   "end": 118.76,
+   "chapter": "Your Turn",
+   "title": "Your Turn: Question",
+   "says": "Your turn. Find the equation of the line through 2, 1 and 5, 10. Pause the video and try it.",
+   "onScreen": "Your turn: question card with a countdown. Q: Find the equation of the line through (2, 1) and (5, 10).",
+   "question": "Find the equation of the line through (2, 1) and (5, 10)",
+   "pauseForStudent": true
+  },
+  {
+   "start": 118.76,
+   "end": 133.29,
+   "chapter": "Your Turn",
+   "title": "Your Turn: Answer",
+   "says": "Up 9, across 3, so m is 3. Then 1 = 3 times 2 plus c, so 1 = 6 plus c, and c is minus 5. So it's y = 3x minus 5. If you got that, you've got it.",
+   "onScreen": "Your turn: the answer A: m = 9 ÷ 3 = 3, c = −5, so y = 3x − 5.",
+   "question": "Find the equation of the line through (2, 1) and (5, 10)",
+   "answer": "m = 9 ÷ 3 = 3, c = −5, so y = 3x − 5"
+  }
+ ],
+ "exportedAt": "2026-12-04"
+}
