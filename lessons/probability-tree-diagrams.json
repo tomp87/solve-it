@@ -1,0 +1,125 @@
+{
+ "id": "probability-tree-diagrams",
+ "title": "Probability tree diagrams",
+ "topic": "probability",
+ "youtubeId": "mJwdjmcjDb8",
+ "duration": 135.77,
+ "chapters": [
+  {
+   "name": "Intro",
+   "start": 0
+  },
+  {
+   "name": "The Method",
+   "start": 12.43
+  },
+  {
+   "name": "Why You Multiply",
+   "start": 35.73
+  },
+  {
+   "name": "One of Each",
+   "start": 47.38
+  },
+  {
+   "name": "Without Replacement",
+   "start": 62.61
+  },
+  {
+   "name": "Check Your Tree",
+   "start": 81.14
+  },
+  {
+   "name": "Exam Tips",
+   "start": 88.09
+  },
+  {
+   "name": "Your Turn",
+   "start": 98.02
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 12.43,
+   "chapter": "Intro",
+   "title": "Intro: The Exam Question",
+   "says": "A bag has 3 red and 2 blue counters. You take one, put it back, and take another. What's the probability both are red? The answer is 9 over 25, and you'll do these in three quick steps.",
+   "onScreen": "Probability tree: question | Red 3/5, Blue 2/5 | find: Red Red | 3 red and 2 blue counters. / Take one, put it back, take another. / P(both red)?"
+  },
+  {
+   "start": 12.43,
+   "end": 35.73,
+   "chapter": "The Method",
+   "title": "The Method: Three Quick Steps",
+   "says": "Step one: draw branches for the first pick. 3 out of 5 are red, 2 out of 5 are blue. Step two: draw the second pick from each branch. You put it back, so it's the same: 3 fifths and 2 fifths. Step three: follow the red, red path and multiply along the branches. 3 fifths times 3 fifths is 9 over 25. So the probability is 9 over 25.",
+   "onScreen": "Probability tree: Red 3/5, Blue 2/5 | find: Red Red",
+   "key": "Draw the first pick. Draw the second pick. Multiply along the branches."
+  },
+  {
+   "start": 35.73,
+   "end": 47.38,
+   "chapter": "Why You Multiply",
+   "title": "Why You Multiply",
+   "says": "Why multiply? 3 fifths of the time, your first counter is red. And of those times, 3 fifths of the time the second is red too. That's 3 fifths of 3 fifths, and 'of' means times.",
+   "onScreen": "Worked: first red: 3/5 of the time | of those, second red: 3/5 | 3/5 of 3/5 = 3/5 × 3/5 = 9/25",
+   "key": "Along a path: multiply."
+  },
+  {
+   "start": 47.38,
+   "end": 62.61,
+   "chapter": "One of Each",
+   "title": "One of Each",
+   "says": "Now: what's the probability of one of each? There are two paths: red then blue, or blue then red. Multiply along each: 6 over 25, and 6 over 25. When there's more than one path, add them. So the probability is 12 over 25.",
+   "onScreen": "Probability tree: Red 3/5, Blue 2/5 | find: Red Blue + Blue Red",
+   "key": "More than one path? Add the paths."
+  },
+  {
+   "start": 62.61,
+   "end": 81.14,
+   "chapter": "Without Replacement",
+   "title": "Without Replacement",
+   "says": "Here's the twist. If you don't put it back, the second pick changes. Take a red first, and there are only 4 counters left: 2 red and 2 blue. Take a blue first, and it's 3 red and 1 blue. Now both red is 3 fifths times 2 quarters, which is 6 over 20. So the probability is 3 over 10.",
+   "onScreen": "Probability tree: Red 3/5, Blue 2/5 | Red 2/4, Blue 2/4 | Red 3/4, Blue 1/4 | find: Red Red",
+   "key": "No replacement? The second pick's numbers change."
+  },
+  {
+   "start": 81.14,
+   "end": 88.09,
+   "chapter": "Check Your Tree",
+   "title": "Check Your Tree",
+   "says": "Quick check: multiply along every path, and the four answers must add up to 1. If they don't, there's a mistake on your tree.",
+   "onScreen": "Probability tree: Red 3/5, Blue 2/5 | Red 2/4, Blue 2/4 | Red 3/4, Blue 1/4 | check",
+   "key": "All the ends add up to 1."
+  },
+  {
+   "start": 88.09,
+   "end": 98.02,
+   "chapter": "Exam Tips",
+   "title": "Exam Tips: Common Mistakes",
+   "says": "The mistakes that lose marks: adding along a path instead of multiplying, forgetting to change the second pick when there's no replacement, and only counting one path when the order doesn't matter.",
+   "onScreen": "Worked: ✗ adding along a path // along a path: multiply | ✗ same numbers without replacement // the bag has changed | ✗ one of each = RB only // RB + BR"
+  },
+  {
+   "start": 98.02,
+   "end": 110.77,
+   "chapter": "Your Turn",
+   "title": "Your Turn: Question",
+   "says": "Your turn. A bag has 4 green and 1 yellow. You take two without putting the first back. What's the probability both are green? Pause the video and try it.",
+   "onScreen": "Your turn: question card with a countdown. Q: 4 green, 1 yellow. Take two, no replacement. P(both green)?",
+   "question": "4 green, 1 yellow. Take two, no replacement. P(both green)?",
+   "pauseForStudent": true
+  },
+  {
+   "start": 110.77,
+   "end": 121.74,
+   "chapter": "Your Turn",
+   "title": "Your Turn: Answer",
+   "says": "First green is 4 fifths. Then 3 green are left out of 4, so 3 quarters. 4 fifths times 3 quarters is 12 over 20, which is 3 fifths. If you got that, you've got it.",
+   "onScreen": "Your turn: the answer A: 4/5 × 3/4 = 12/20 = 3/5.",
+   "question": "4 green, 1 yellow. Take two, no replacement. P(both green)?",
+   "answer": "4/5 × 3/4 = 12/20 = 3/5"
+  }
+ ],
+ "exportedAt": "2026-12-08"
+}
