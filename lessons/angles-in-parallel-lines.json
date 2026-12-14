@@ -1,0 +1,124 @@
+{
+ "id": "angles-in-parallel-lines",
+ "title": "Angles in parallel lines",
+ "topic": "area-perimeter",
+ "youtubeId": "a0BoOwjUED8",
+ "duration": 107.31,
+ "chapters": [
+  {
+   "name": "Intro",
+   "start": 0
+  },
+  {
+   "name": "The Method",
+   "start": 9.09
+  },
+  {
+   "name": "Alternate Angles",
+   "start": 29.4
+  },
+  {
+   "name": "Corresponding Angles",
+   "start": 35.56
+  },
+  {
+   "name": "Two More You Need",
+   "start": 43.7
+  },
+  {
+   "name": "Writing Your Reasons",
+   "start": 52.02
+  },
+  {
+   "name": "Exam Tips",
+   "start": 61.62
+  },
+  {
+   "name": "Your Turn",
+   "start": 70.72
+  }
+ ],
+ "beats": [
+  {
+   "start": 0,
+   "end": 9.09,
+   "chapter": "Intro",
+   "title": "Intro: The Exam Question",
+   "says": "Two parallel lines, one angle is 70 degrees. Find x. The answer is 110 degrees, and by the end of this video you'll spot the shape in seconds.",
+   "onScreen": "Parallel angles: question | given: top bottom-left 70 | find: bottom top-left | co-interior"
+  },
+  {
+   "start": 9.09,
+   "end": 29.4,
+   "chapter": "The Method",
+   "title": "The Method: Three Quick Steps",
+   "says": "Step one: trace the lines that join the two angles. Here it makes a C shape. Step two: name the rule. C angles are co-interior, and co-interior angles add up to 180. Step three: work it out. 180 minus 70 is 110. So x is 110 degrees.",
+   "onScreen": "Parallel angles: given: top bottom-left 70 | find: bottom top-left | co-interior",
+   "key": "Trace the shape. Name the rule. Work it out."
+  },
+  {
+   "start": 29.4,
+   "end": 35.56,
+   "chapter": "Alternate Angles",
+   "title": "Alternate Angles: The Z",
+   "says": "If the shape is a Z, they're alternate angles, and alternate angles are equal. So this x is just 70.",
+   "onScreen": "Parallel angles: given: top bottom-left 70 | find: bottom top-right | alternate",
+   "key": "Z shape: alternate angles are equal."
+  },
+  {
+   "start": 35.56,
+   "end": 43.7,
+   "chapter": "Corresponding Angles",
+   "title": "Corresponding Angles: The F",
+   "says": "If the shape is an F, they're corresponding angles, in the same position at each line. Corresponding angles are equal too, so x is 70.",
+   "onScreen": "Parallel angles: given: top top-right 70 | find: bottom top-right | corresponding",
+   "key": "F shape: corresponding angles are equal."
+  },
+  {
+   "start": 43.7,
+   "end": 52.02,
+   "chapter": "Two More You Need",
+   "title": "Two More You Need",
+   "says": "Two more rules come up all the time. Vertically opposite angles, across the X, are equal. And angles on a straight line add up to 180.",
+   "onScreen": "Worked: vertically opposite (across the X) → equal | angles on a straight line → add to 180° | Z = equal · F = equal · C = 180°",
+   "key": "Vertically opposite: equal. Straight line: 180°."
+  },
+  {
+   "start": 52.02,
+   "end": 61.62,
+   "chapter": "Writing Your Reasons",
+   "title": "Writing Your Reasons",
+   "says": "In the exam, you get marks for the reason, not just the number. Write the proper name: alternate angles are equal. Never write 'Z angles', because examiners don't accept it.",
+   "onScreen": "Worked: ✓ \"alternate angles are equal\" | ✓ \"corresponding angles are equal\" | ✓ \"co-interior angles add up to 180°\" | ✗ \"Z angles\" // no marks"
+  },
+  {
+   "start": 61.62,
+   "end": 70.72,
+   "chapter": "Exam Tips",
+   "title": "Exam Tips: Common Mistakes",
+   "says": "The mistakes that lose marks: saying co-interior angles are equal when they add to 180, mixing up alternate and corresponding, and leaving out the reason.",
+   "onScreen": "Worked: ✗ co-interior angles are equal // they add to 180° | ✗ mixing up Z and F // trace the shape first | ✗ no reason given // name the rule every time"
+  },
+  {
+   "start": 70.72,
+   "end": 82.96,
+   "chapter": "Your Turn",
+   "title": "Your Turn: Question",
+   "says": "Your turn. Two co-interior angles between parallel lines. One is 48 degrees. Find the other, and give a reason. Pause the video and try it.",
+   "onScreen": "Your turn: question card with a countdown. Q: Two co-interior angles. One is 48°. Find the other, with a reason.",
+   "question": "Two co-interior angles. One is 48°. Find the other, with a reason",
+   "pauseForStudent": true
+  },
+  {
+   "start": 82.96,
+   "end": 93.09,
+   "chapter": "Your Turn",
+   "title": "Your Turn: Answer",
+   "says": "180 minus 48 is 132 degrees. Reason: co-interior angles add up to 180. If you got that, with the reason, you've got it.",
+   "onScreen": "Your turn: the answer A: 180° − 48° = 132°, co-interior angles add up to 180°.",
+   "question": "Two co-interior angles. One is 48°. Find the other, with a reason",
+   "answer": "180° − 48° = 132°, co-interior angles add up to 180°"
+  }
+ ],
+ "exportedAt": "2026-12-14"
+}
